@@ -1,0 +1,11 @@
+Souma 40
+Test1 50
+Test2 90
+Test3 40
+Test4 30
+Test5 10
+Test6 70
+Test7 80
+Test8 20
+1 25
+123 -1

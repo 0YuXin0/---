@@ -1,0 +1,23 @@
+70 110
+630 590
+
+110 190 ./game_materials/horrorEvent1-1.png
+550 190 ./game_materials/horrorEvent1-2.jpg
+550 350 ./game_materials/horrorEvent1-3.jpg
+270 310 ./game_materials/horrorEvent1-4.png
+310 510 ./game_materials/horrorEvent1-5.jpg
+
+430 270
+510 350
+310 270
+350 430
+190 430
+510 510
+
+510 110 510 270 0 0 25
+510 430 590 430 1 1 25
+150 350 430 350 1 0 25
+190 530 190 590 0 0 25
+
+./game_materials/storylineBox1.png 310 190
+./game_materials/storylineBox2.png 590 510

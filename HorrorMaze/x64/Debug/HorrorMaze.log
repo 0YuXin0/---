@@ -1,0 +1,19 @@
+﻿  base_data.cpp
+  dao.cpp
+  dao.h
+  main.cpp
+  service.cpp
+  utils.cpp
+D:\HorrorMaze\HorrorMaze\utils.cpp(263,14): warning C4244: “参数”: 从“_Elem”转换到“_Elem”，可能丢失数据
+          with
+          [
+              _Elem=wchar_t
+          ]
+          and
+          [
+              _Elem=char
+          ]
+  view.cpp
+  正在生成代码...
+x64\Debug\dao.obj : warning LNK4042: 对象被多次指定；已忽略多余的指定
+  HorrorMaze.vcxproj -> D:\HorrorMaze\x64\Debug\HorrorMaze.exe
